@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="media/yummy.png" rel="icon">
+    <title>Yummy.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hero">
+        <nav>
+            <a href="#" class="brand-name">Yummy<span id="brand">.</span></a>
+            <ul class="navbar"> 
+                <li><a href="#hero1">Home</a></li>
+                <li><a href="#hero2">About</a></li>
+                <li><a href="#our-menu">Menu</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#chefs">Chefs</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li class="dropdown">
+                    <a href="#"><span>Dropdown</span> <i class="fa-solid fa-chevron-down"></i></a>
+                    <ul>
+                        <li><a href="#">Dropdown 1</a></li>
+                        <li class="dropdown">
+                            <a href="#"><span>Deep Dropdown</span> <i class="fa-solid fa-chevron-right"></i></a>
+                            <ul>
+                                <li><a href="#">Deep Dropdown 1</a></li>
+                                <li><a href="#">Deep Dropdown 2</a></li>
+                                <li><a href="#">Deep Dropdown 3</a></li>
+                                <li><a href="#">Deep Dropdown 4</a></li>
+                                <li><a href="#">Deep Dropdown 5</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">Dropdown 2</a></li>
+                        <li><a href="#">Dropdown 3</a></li>
+                        <li><a href="#">Dropdown 4</a></li>
+                    </ul>
+                </li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+            <a href="#book-a-table" class="btn-book">Book a Table</a>
+        </nav>
+    </div>
+    <section id="hero1">
+        <div class="container">
+            <div class="welcome">
+                <h1 class="headers1">
+                    Enjoy Your Healthy
+                    <br>
+                    Delicious Food
+                </h1>
+                <p>We are team of talented designers making websites with Bootstrap</p>
+                <div class="labels">
+                    <a href="#book-a-table" class="btn-book">Book a Table</a>
+                    <a href="#" id="youtube"><i class="bi bi-play-circle" style="color: red"></i><span>Watch Video</span></a>
+                </div>
+            </div>
+            <div class="image1">
+                <img src="media/hero-img.png" alt="Hero Image" width="550px">
+            </div>
+        </div>
+    </section>
+
+    <section id="hero2">
+        <div class="about">
+            <h5>About</h5>
+            <p class="headers1">Learn More <span class="headers1" style="color: red;">About Us</span></p>
+            <div class="about-us">
+                <div class="about-img-wrap">
+                    <img src="media/about.jpg" alt="about us" id="about-pic1">
+                    <div class="book-a-table">
+                        <h3>Book a Table</h3>
+                        <p>+1 5589 55488 55</p>
+                    </div>
+                </div>
+                <div class="about-2">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <ul>
+                        <li><i class="bi bi-check-circle-fill" style="font-size: 25px;"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                        <li><i class="bi bi-check-circle-fill" style="font-size: 25px;"></i> Duis aute irure dolor in reprehenderit in voluptate velit.</li>
+                        <li><i class="bi bi-check-circle-fill" style="font-size: 25px;"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                    </ul>
+                    <p id="p1">Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident</p>
+                    <img src="media/about-2.jpg" alt="about-2" id="about-pic2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hero3">
+        <div class="why-choose">
+            <div class="summary">
+                <h4 style="font-size: 34px; color: white; font-family: Roboto, system-ui, sans-serif;">Why Choose Yummy</h4>
+                <p style="font-size: 16px; color: white; font-family: Roboto, system-ui, sans-serif;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Duis aute irure dolor in reprehenderit Asperiores dolores sed et. Tenetur quia eos. Autem tempore quibusdam vel necessitatibus optio ad corporis.</p>
+                <a href="#" class="btn-book2">Learn More ></a>
+            </div>
+            <div class="card">
+                <i class="bi bi-clipboard-data"></i>
+                <h4>Corporis voluptates officia eiusmod</h4>
+                <p>Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris nisi ut aliquip</p>
+            </div>
+            <div class="card">
+                <i class="bi bi-gem"></i>
+                <h4>Ullamco laboris ladore lore pan</h4>
+                <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt</p>
+            </div>
+            <div class="card">
+                <i class="bi bi-inboxes"></i>
+                <h4>Labore consequatur incidid dolore</h4>
+                <p>Aut suscipit aut cum nemo deleniti aut omnis. Doloribus ut maiores omnis facere</p>
+            </div>
+        </div>
+    </section>
+    <section class="stats-section">
+        <div class="stats-container">   
+            <div class="stat">
+            <h3>232</h3>
+            <p>Clients</p>
+            </div>
+            <div class="stat">
+            <h3>521</h3>
+            <p>Projects</p>
+            </div>
+            <div class="stat">
+            <h3>1453</h3>
+            <p>Hours Of Support</p>
+            </div>
+            <div class="stat">
+            <h3>32</h3>
+            <p>Workers</p>
+            </div>
+        </div>
+    </section>
+    <section id="our-menu">
+        <div class="menu-container">
+            <h2 style="font-weight: 400; color: #666; font-size: 15px;">Our Menu</h2>
+            <p class="headers1">Check Our <span style="color: red;" class="headers1">Yummy Menu</span></p>
+        </div>
+        <div class="container2">
+            <ul class="menu-lables">
+            <li><h4>Starters</h4></li>
+            <li><h4>Breakfast</h4></li>
+            <li><h4>Lunch</h4></li>
+            <li><h4>Dinner</h4></li>
+            </ul>
+            <div class="tab-header">
+            <p style="font-weight: 400; color: #666; font-size: 15px;">Menu</p>
+            <h3 class="headers1" style="color: red; font-size: 45px" >Starters</h3>
+            </div>
+            <div class="menu-items-wrapper">
+            <div class="menu-item">
+                <a href="media/menu-item-1.webp">
+                <img src="media/menu-item-1.webp" alt="">
+                </a>
+                <h4>Magnam Tiste</h4>
+                <p class="ingredients">Lorem, deren, trataro, filede, nerada</p>
+                <p class="price">$5.95</p>
+            </div>
+            <div class="menu-item">
+                <a href="media/menu-item-2.webp">
+                <img src="media/menu-item-2.webp" alt="">
+                </a>
+                <h4>Aut Luia</h4>
+                <p class="ingredients">Lorem, deren, trataro, filede, nerada</p>
+                <p class="price">$14.95</p>
+            </div>
+            <div class="menu-item">
+                <a href="media/menu-item-3.webp">
+                <img src="media/menu-item-3.webp" alt="">
+                </a>
+                <h4>Est Eligendi</h4>
+                <p class="ingredients">Lorem, deren, trataro, filede, nerada</p>
+                <p class="price">$8.95</p>
+            </div>
+            <div class="menu-item">
+                <a href="media/menu-item-4.webp">
+                <img src="media/menu-item-4.webp" alt="">
+                </a>
+                <h4>Eos Luibusdam</h4>
+                <p class="ingredients">Lorem, deren, trataro, filede, nerada</p>
+                <p class="price">$12.95</p>
+            </div>
+            <div class="menu-item">
+                <a href="media/menu-item-5.webp">
+                <img src="media/menu-item-5.webp" alt="">
+                </a>
+                <h4>Eos Luibusdam</h4>
+                <p class="ingredients">Lorem, deren, trataro, filede, nerada</p>
+                <p class="price">$12.95</p>
+            </div>
+            <div class="menu-item">
+                <a href="media/menu-item-6.webp">
+                <img src="media/menu-item-6.webp" alt="">
+                </a>
+                <h4>Laboriosam Direva</h4>
+                <p class="ingredients">Lorem, deren, trataro, filede, nerada</p>
+                <p class="price">$9.95</p>
+            </div>
+            </div>
+        </div>
+    </section>
+        <section id="testimonial">
+            <div class="testimonial-head">
+                <h2 style="font-weight: 400; color: #666; font-size: 15px;">TESTIMONIALS</h2>
+                <p class="headers1" style="font-size: 48px;">What Are They <span class="headers1" style="color: red; font-size: 48px;">Saying About Us</span></p>
+            </div>
+            <div class="testimonial-content">
+                <div class="testimonial-text">
+                    <p>
+                    <i class="bi bi-quote quote-icon-left"></i>
+                    <span>Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.</span>
+                    <i class="bi bi-quote quote-icon-right"></i>
+                    </p><br>
+                
+                        <h3 style=" font-family: 'Amatic SC', cursive; font-weight: 600; margin-bottom: 10px;">Sara Wilsson</h3>
+                        <h4 style=" font-family: 'Amatic SC', cursive; color: #666; margin-bottom: 10px;">Designer</h4>   
+                        <div class="stars" style="color: gold;">
+                            <i class="bi bi-star-fill" ></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                </div>  
+            
+                <div class="testimonial-image">
+                    <img src="media/client.jpg" alt="client image">
+                </div>
+            </div>
+        </section>
+        <section id="events">
+            <div class="events-head">
+                    <div class="event-card" style="background-image: url(media/event-img1.avif)">
+                    <h3>Private Parties</h3>
+                    <div class="mrp">$99</div>
+                    <p class="description">
+                        Quo corporis voluptas ea ad. Consectetur inventore sapiente ipsum voluptas eos omnis facere. Enim facilis veritatis id est rem repudiandae nulla expedita quas.
+                    </p>
+                    </div>
+
+                    <div class="event-card" style="background-image: url(media/event-img2.jpg)">
+                    <h3>Birthday Parties</h3>
+                    <div class="mrp">$289</div>
+                    <p class="description">
+                        In delectus sint qui et enim. Et ab repudiandae inventore quaerat doloribus. Facere nemo vero est ut dolores ea assumenda et. Delectus saepe accusamus aspernatur.
+                    </p>
+                    </div>
+
+                    <div class="event-card" style="background-image: url(media/event-img3.jpg)">
+                    <h3>Wedding Parties</h3>
+                    <div class="mrp">$499</div>
+                    <p class="description">
+                        Laborum aperiam atque omnis minus omnis est qui assumenda quos. Quis id sit quibusdam. Esse quisquam ducimus officia ipsum ut quibusdam maxime. Non enim perspiciatis.
+                    </p>
+                    </div>
+            </div>
+        </section>
+        <section id="chefs" class="chefs section">
+        <div class="chefs-title">
+            <h2 style="font-weight: 400; color: #666; font-size: 15px">CHEFS</h2><br>
+            <p><span class="headers1" style="font-size: 48px;">OUR</span> <span class="headers1" style="color: red; font-size: 48px;">PROFFESIONAL CHEFS<br></span></p>
+        </div>
+
+        <div class="container3">
+            <div class="chef-card">
+                <div class="member-img">
+                    <img src="media/chef-img1.jpg" class="img-fluid" alt="chefs-1"  style="border-top-left-radius: 5px; border-top-right-radius: 5px;">
+                </div>
+                <div class="member-info">
+                    <h4>Walter White</h4>
+                    <span style="color: #666;">Master Chef</span>
+                    <p>Velit aut quia fugit et et. Dolorum ea voluptate vel tempore tenetur ipsa quae aut. Ipsum exercitationem iure minima enim corporis et voluptate.</p>
+                </div>
+            </div>
+            <div class="chef-card">
+                <div class="member-img">
+                    <img src="media/chef-img3.jpg" class="img-fluid" alt="chefs-2"  style="border-top-left-radius: 5px; border-top-right-radius: 5px;">
+                </div>
+                <div class="member-info">
+                    <h4>Sarah Jhonson</h4>
+                    <span style="color: #666;">Patissier</span>
+                    <p>Quo esse repellendus quia id. Est eum et accusantium pariatur fugit nihil minima suscipit corporis. Voluptate sed quas reiciendis animi neque sapiente.</p>
+                </div>
+            </div>
+            <div class="chef-card">
+                <div class="member-img">
+                    <img src="media/chef-img2.jpg" class="img-fluid" alt="chefs-3"  style="border-top-left-radius: 5px; border-top-right-radius: 5px;">
+                </div>
+                <div class="member-info">
+                    <h4>William Anderson</h4>
+                    <span style="color: #666;">Cook</span>
+                    <p>Vero omnis enim consequatur. Voluptas consectetur unde qui molestiae deserunt. Voluptates enim aut architecto porro aspernatur molestiae modi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="book-a-table" class="book-a-table-section">
+        <div class="container4">
+            <h2 style="font-weight: 400; color: #666; font-size: 15px;">BOOK A TABLE</h2>
+            <p><span class="headers1" style="font-size: 48px;">Book Your</span> <span class="headers1" style="color: red; font-size: 48px;">Stay With Us<br></span></p>
+        </div>
+        <div class="book">
+            <div class="book-img" style="background-image: url(media/booking-img.avif);"></div>
+
+            <div class="booking-form">
+                <form>
+                    <div class="form">
+                        <div class="fields">
+                            <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required="">
+                        </div>
+                        <div class="fields">
+                            <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required="">
+                        </div>
+                        <div class="fields">
+                            <input type="text" class="form-control" name="phone" id="phone" placeholder="Your Phone" required="">
+                        </div>
+                        <div class="fields">
+                            <input type="date" name="date" class="form-control" id="date" placeholder="Date" required="">
+                        </div>
+                        <div class="fields">
+                            <input type="time" class="form-control" name="time" id="time" placeholder="Time" required="">
+                        </div>
+                        <div class="fields">
+                            <input type="number" class="form-control" name="people" id="people" placeholder="# of people" required="">
+                        </div>
+                    </div>
+
+                    <div class="message-field">
+                        <textarea class="form-control" name="message" rows="5" placeholder="Message"></textarea>
+                    </div>
+                    <button type="submit">Book a Table</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <section id="gallery" class="gallery">
+        <div class="container5">
+            <h2 style="font-weight: 400; color: #666; font-size: 15px;">GALLERY</h2><br>
+            <p><span class="headers1" style="font-size: 48px;">Check</span> <span class="headers1" style="color: red; font-size: 48px;">Our Gallery</span></p>
+        </div>
+        <div class="gallery-img">
+            <div class="gallery-images"><img src="media/gallery-2.jpg" alt="gallery images" width="250px" height="220px"></div>
+            <div class="gallery-images"><img src="media/gallery-3.jpg" alt="gallery images" width="250px" height="220px"></div>
+            <div class="gallery-images"><img src="media/gallery-4.jpg" alt="gallery images" width="250px" height="220px"></div>
+            <div class="gallery-images"><img src="media/gallery-5.jpg" alt="gallery images" width="250px" height="220px"></div>
+            <div class="gallery-images"><img src="media/gallery-6.jpg" alt="gallery images" width="250px" height="220px"></div>
+        </div>
+    </section>
+    <section id="Contact" class="Contact">
+        <div class="container6">
+            <h2 style="font-weight: 400; color: #666; font-size: 15px;">CONTACT</h2>
+            <p>
+            <span class="headers1" style="font-size: 48px;">Need Help?</span>
+            <span class="headers1" style="color: red; font-size: 48px;">Contact Us</span>
+            </p>
+        </div>
+        <div class="map-box">
+            <iframe
+            class="map"
+            src="https://www.google.com/maps?q=bangalore&z=15&output=embed"
+            title="Location on Google Maps">
+            </iframe>
+        </div>
+        <div class="details">
+            <div class="extra-details">
+            <i class="icon bi bi-geo-alt flex-shrink-0"></i>
+            <div>
+                <h3>Address</h3>
+                <p>A108 Adam Street, New York, NY 535022</p>
+            </div>
+            </div>
+            <div class="extra-details">
+            <i class="icon bi bi-telephone flex-shrink-0"></i>
+            <div>
+                <h3>Call Us</h3>
+                <p>+1 5589 55488 55</p>
+            </div>
+            </div>
+            <div class="extra-details">
+            <i class="icon bi bi-envelope flex-shrink-0"></i>
+            <div>
+                <h3>Email Us</h3>
+                <p>info@example.com</p>
+            </div>
+            </div>
+            <div class="extra-details">
+            <i class="icon bi bi-clock flex-shrink-0"></i>
+            <div>
+                <h3>Opening Hours</h3>
+                <p><strong>Mon-Sat:</strong> 11AM - 23PM; <strong>Sunday:</strong> Closed</p>
+            </div>
+            </div>
+        </div>
+        <form class="last-form">
+
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea type="text" name="subject" placeholder="Subject" required style="resize: none;"></textarea>
+            <textarea name="message" rows="6" placeholder="Message" required></textarea>
+            <button type="submit" class="btn-book">Send Message</button>
+        </form>
+    </section>
+    <footer id="footer" class="footer-dark-background">
+
+    <div class="container7">
+        <div class="foots">
+            <i class="bi bi-geo-alt icon" style="color: red; font-size: 25px;"></i>
+            <div class="foot-address2">
+                <h4>Address</h4>
+                <p>A108 Adam Street</p>
+                <p>New York, NY 535022</p>
+                <p></p>
+            </div>
+        </div>
+        <div class="foots">
+            <i class="bi bi-telephone icon" style="color: red; font-size: 25px;"></i>
+            <div>
+                <h4>Contact</h4>
+                <p>
+                <strong>Phone:</strong> <span>+1 5589 55488 55</span><br>
+                <strong>Email:</strong> <span>demo@gmail.com</span>
+                </p>
+            </div>
+        </div>
+        <div class="foots">
+            <i class="bi bi-clock icon" style="color: red; font-size: 25px;"></i>
+            <div>
+                <h4>Opening Hours</h4>
+                <p>
+                <strong>Mon-Sat:</strong> <span>11AM - 23PM</span><br>
+                <strong>Sunday</strong>: <span>Closed</span>
+                </p>
+            </div>
+        </div>
+
+        <div class="social">
+            <h4>Follow Us</h4><br>
+            <div class="social-links">
+                <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© <span>Copyright</span> <strong class="brand">Yummy</strong> <span>All Rights Reserved</span></p>
+        <div class="credits">
+            Designed by <a href="#" style="color: #ce1212; text-decoration: none;">BootstrapMade</a>
+        </div>
+    </div>
+
+  </footer>
+</body>
+</html> 
